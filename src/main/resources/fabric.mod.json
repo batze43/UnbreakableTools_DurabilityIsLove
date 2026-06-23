@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "unstoppableunbreakableforceinfinitedurability",
-  "version": "1.0.0",
+  "version": "1.0.0b",
 
   "name": "UnbreakableTools - DurabilityIsLove",
-  "description": "This is a mod that removes durability from tools.",
+  "description": "This is a mod that removes durability.",
   "authors": [
     "Batze"
   ],

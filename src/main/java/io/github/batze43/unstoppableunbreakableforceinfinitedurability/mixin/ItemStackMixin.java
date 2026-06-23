@@ -13,15 +13,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(ItemStack.class)
 public abstract class ItemStackMixin {
 
-    @Shadow
-    public abstract Item getItem();
 
     @Inject(method = "damage", at = @At("HEAD"), cancellable = true)
     void noDamageUnlessArmor(int entity, Entity par2, CallbackInfo ci){
-        boolean isArmor = getItem() instanceof ArmorItem;
-        if(!isArmor){
-            ci.cancel();
-        }
+        ci.cancel();
     }
 
 }
